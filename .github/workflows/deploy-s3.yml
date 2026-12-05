@@ -17,8 +17,8 @@ env:
   BUCKET:   6f-dec-01 
   BACKUP:   backups/index-previous.html
   REGION:   us-east-1
-  DIST_ID:  E20BB9YONCVIZ8
-  SITE_URL: https://d1aw8419we2977.cloudfront.net
+  DIST_ID:  E25TKL34X48G0R
+  SITE_URL: https://d38j2tag64ivyn.cloudfront.net
   MARKER:   SITE-OK
 
 jobs:
