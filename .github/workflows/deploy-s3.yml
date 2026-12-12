@@ -14,11 +14,11 @@ permissions:
 #dj
 env:
   FILE:     index.html
-  BUCKET:   6f-06-12 
+  BUCKET:   6f-dec-12  
   BACKUP:   backups/index-previous.html
   REGION:   us-east-1
-  DIST_ID:  E3VMZO5WE0EHY0
-  SITE_URL: https://d1fq5mpfm5g2m6.cloudfront.net
+  DIST_ID:  ELBWGZAGJVUCH
+  SITE_URL: https://d1pw03fsfahqvb.cloudfront.net
   MARKER:   SITE-OK
 
 jobs:
